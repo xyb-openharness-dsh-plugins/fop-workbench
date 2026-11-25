@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "disease": "Fibrodysplasia Ossificans Progressiva (FOP / Myositis Ossificans Progressiva)",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T10:10:42.622Z",
+  "source": "clinicaltrials_gov",
+  "activeStatuses": [
+    "RECRUITING",
+    "NOT_YET_RECRUITING",
+    "ACTIVE_NOT_RECRUITING",
+    "ENROLLING_BY_INVITATION",
+    "AVAILABLE",
+    "COMPLETED"
+  ],
+  "queries": [
+    "Fibrodysplasia Ossificans Progressiva",
+    "Myositis Ossificans Progressiva",
+    "Palovarotene FOP",
+    "Garetosmab FOP",
+    "ACVR1 Fibrodysplasia Ossificans Progressiva"
+  ],
+  "rawUniqueCount": 21,
+  "excludedCount": 2,
+  "recordCount": 19,
+  "dbCount": 19,
+  "sourceStatusRows": 5,
+  "chinaSiteCount": 2,
+  "files": {
+    "trials.jsonl": {
+      "sha256": "07c227641740a8befe82dc5f3f6422db54bb7b42de7bfce3b1e6b6f7c320907b",
+      "bytes": 66511
+    },
+    "trials.sqlite": {
+      "sha256": "2c67f9efc7b35a1ebe999e42153f73b7c766dbdb1c2191cbeb92463b50cc294e",
+      "bytes": 90112
+    },
+    "SUMMARY.md": {
+      "sha256": "f8066e842b90b5e1409b5f5852e968c44009181089f211959d90a35be549e3b8",
+      "bytes": 3371
+    }
+  }
+}
