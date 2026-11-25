@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/fop-workbench",
+  "title": "进行性骨化性纤维发育不良患者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/fop-workbench",
+  "description": "进行性骨化性纤维发育不良（FOP · 罕见病 #28）专科全流程工作台",
+  "slug": "fop-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "进行性骨化性纤维发育不良患者及家属、骨科与罕见病专科医生",
+  "scenario": "日常异位骨化发作监测、用药与骨代谢指标追踪、急救禁忌警示、真实世界临床试验匹配",
+  "coreFlow": [
+    "进入看板查看当前档案与急救禁忌警示",
+    "录入最新指标与急性发作自评",
+    "在一图秀中对照治疗泳道与指标趋势",
+    "在临床研究模块匹配真实试验"
+  ],
+  "completion": "输出标准化指标趋势、3D 翻转卡、一图秀多指标图表与试验推荐"
+}

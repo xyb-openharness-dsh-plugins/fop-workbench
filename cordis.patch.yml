@@ -1,0 +1,5 @@
+- insert:
+    - id: fop-main
+      name: "@xyb-community/fop-workbench"
+      config:
+        root: !!js dshHomePath('fop')
